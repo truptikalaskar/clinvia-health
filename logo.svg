@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Clinvia Health logo: open "C" embracing a medical plus. Replace this file to rebrand. -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4F74F0"/>
+      <stop offset="1" stop-color="#2A3F9E"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="17" fill="url(#tile)"/>
+  <!-- open C -->
+  <path d="M43.5 22.4 A15 15 0 1 0 43.5 41.6" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  <!-- medical plus -->
+  <rect x="29.6" y="25.5" width="4.8" height="13" rx="2.2" fill="#7FD8F5"/>
+  <rect x="25.5" y="29.6" width="13" height="4.8" rx="2.2" fill="#7FD8F5"/>
+</svg>
